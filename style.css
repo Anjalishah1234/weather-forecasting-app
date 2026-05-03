@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1e1f26;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.app {
+    width: 900px;
+    padding: 30px;
+}
+
+.search {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search input {
+    padding: 8px;
+    width: 300px;
+}
+
+.search button {
+    padding: 8px 15px;
+    margin-left: 5px;
+    background: #f1c40f;
+    border: none;
+    cursor: pointer;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.left img {
+    width: 80px;
+}
+
+.left h1 {
+    font-size: 64px;
+    margin: 0;
+}
+
+canvas {
+    margin: 40px 0;
+}
+
+.days {
+    display: flex;
+    justify-content: space-between;
+}
+
+.day {
+    background: #2a2b32;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    width: 110px;
+}
+
+.day img {
+    width: 40px;
+}
+

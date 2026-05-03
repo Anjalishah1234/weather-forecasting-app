@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SEARCH -->
+    <div class="search">
+        <input id="cityInput" placeholder="Enter City or City,Country (Delhi,IN)">
+        <button onclick="searchCity()">Search</button>
+    </div>
+
+    <!-- TOP WEATHER -->
+    <div class="top">
+        <div class="left">
+            <img id="icon">
+            <h1 id="temp">--°C</h1>
+            <p id="details"></p>
+        </div>
+
+        <div class="right">
+            <h2 id="cityName">Weather</h2>
+            <p id="date"></p>
+            <p id="condition"></p>
+        </div>
+    </div>
+
+    <!-- GRAPH -->
+    <canvas id="tempChart"></canvas>
+
+    <!-- DAILY FORECAST -->
+    <div class="days" id="days"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
